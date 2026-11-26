@@ -4,6 +4,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
+  // 89 characters: the warranty is void before you buy it, and only your
+  // grandfather (who must exist for you to exist) can file the claim.
   "WARNING: Warranty void if used before purchase. Claims must be filed by your grandfather.";
 
 const MAX_CHARS = 120;
